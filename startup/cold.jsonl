@@ -1,0 +1,45 @@
+{"case": 6, "mode": "installed", "first": 5855125, "setup": 5837292, "import_ns": 21481375, "build_ms": 0.000166997779160738, "load_ms": 0.2361670194659382, "pack_ms": 0.759374990593642, "cache": true}
+{"case": 14, "mode": "installed", "first": 3239250, "setup": 3131750, "import_ns": 22146500, "build_ms": 8.399365469813347e-05, "load_ms": 0.26095801149494946, "pack_ms": 0.2836249768733978, "cache": true}
+{"case": 6, "mode": "eager", "first": 85291, "setup": 0}
+{"case": 3, "mode": "empty", "first": 589248875, "setup": 589162666, "import_ns": 21418833, "build_ms": 127.81891698250547, "load_ms": 325.73787501314655, "pack_ms": 0.18716597696766257, "cache": false}
+{"case": 13, "mode": "empty", "first": 585523333, "setup": 584685833, "import_ns": 20895875, "build_ms": 127.40866700187325, "load_ms": 321.52591698104516, "pack_ms": 0.4351670213509351, "cache": false}
+{"case": 12, "mode": "eager", "first": 115708, "setup": 0}
+{"case": 13, "mode": "eager", "first": 270875, "setup": 0}
+{"case": 11, "mode": "empty", "first": 581997166, "setup": 581602250, "import_ns": 21389375, "build_ms": 128.6977909912821, "load_ms": 320.89475000975654, "pack_ms": 0.32350001856684685, "cache": false}
+{"case": 10, "mode": "installed", "first": 1551625, "setup": 1505166, "import_ns": 21352375, "build_ms": 0.00012500095181167126, "load_ms": 0.23979201796464622, "pack_ms": 0.20116599625907838, "cache": true}
+{"case": 8, "mode": "eager", "first": 143250, "setup": 0}
+{"case": 5, "mode": "eager", "first": 106375, "setup": 0}
+{"case": 9, "mode": "empty", "first": 549361916, "setup": 549141708, "import_ns": 21193292, "build_ms": 129.5765420072712, "load_ms": 289.1012909822166, "pack_ms": 0.24816699442453682, "cache": false}
+{"case": 5, "mode": "installed", "first": 2342792, "setup": 2329417, "import_ns": 21454625, "build_ms": 8.300412446260452e-05, "load_ms": 0.23833397426642478, "pack_ms": 0.12795801740139723, "cache": true}
+{"case": 11, "mode": "eager", "first": 242958, "setup": 0}
+{"case": 8, "mode": "installed", "first": 2580083, "setup": 2552625, "import_ns": 21040791, "build_ms": 0.00012500095181167126, "load_ms": 0.2509159967303276, "pack_ms": 0.16379100270569324, "cache": true}
+{"case": 1, "mode": "eager", "first": 89625, "setup": 0}
+{"case": 0, "mode": "eager", "first": 53334, "setup": 0}
+{"case": 0, "mode": "installed", "first": 1027917, "setup": 1021125, "import_ns": 21256791, "build_ms": 0.00012500095181167126, "load_ms": 0.24399999529123306, "pack_ms": 0.08808300481177866, "cache": true}
+{"case": 4, "mode": "installed", "first": 1391000, "setup": 1377917, "import_ns": 25465500, "build_ms": 0.00012500095181167126, "load_ms": 0.29320799512788653, "pack_ms": 0.15341700054705143, "cache": true}
+{"case": 9, "mode": "installed", "first": 1365500, "setup": 1338083, "import_ns": 24796958, "build_ms": 0.00020899460650980473, "load_ms": 0.27529100771062076, "pack_ms": 0.14370799181051552, "cache": true}
+{"case": 8, "mode": "empty", "first": 606466167, "setup": 606279792, "import_ns": 26239042, "build_ms": 150.59225002187304, "load_ms": 315.77154199476354, "pack_ms": 0.2449589956086129, "cache": false}
+{"case": 4, "mode": "eager", "first": 92750, "setup": 0}
+{"case": 10, "mode": "empty", "first": 547111292, "setup": 546727333, "import_ns": 22624083, "build_ms": 132.37591701908968, "load_ms": 282.80041698599234, "pack_ms": 0.31579198548570275, "cache": false}
+{"case": 11, "mode": "installed", "first": 2824084, "setup": 2765250, "import_ns": 22431542, "build_ms": 8.300412446260452e-05, "load_ms": 0.27033398509956896, "pack_ms": 0.22112499573267996, "cache": true}
+{"case": 12, "mode": "empty", "first": 550537625, "setup": 550131042, "import_ns": 21931125, "build_ms": 130.14708401169628, "load_ms": 285.94874998088926, "pack_ms": 0.32812499557621777, "cache": false}
+{"case": 1, "mode": "installed", "first": 1154708, "setup": 1146583, "import_ns": 22670750, "build_ms": 0.00012500095181167126, "load_ms": 0.2750830026343465, "pack_ms": 0.10883301729336381, "cache": true}
+{"case": 3, "mode": "installed", "first": 1086084, "setup": 1077375, "import_ns": 23182791, "build_ms": 8.40227585285902e-05, "load_ms": 0.2632079995237291, "pack_ms": 0.09770799078978598, "cache": true}
+{"case": 10, "mode": "eager", "first": 259500, "setup": 0}
+{"case": 7, "mode": "eager", "first": 138750, "setup": 0}
+{"case": 7, "mode": "installed", "first": 1320084, "setup": 1294459, "import_ns": 22340041, "build_ms": 0.00012500095181167126, "load_ms": 0.24412499624304473, "pack_ms": 0.1675420207902789, "cache": true}
+{"case": 2, "mode": "eager", "first": 98917, "setup": 0}
+{"case": 5, "mode": "empty", "first": 583385083, "setup": 583305416, "import_ns": 21441208, "build_ms": 130.8999169850722, "load_ms": 321.4722080156207, "pack_ms": 0.2197920111939311, "cache": false}
+{"case": 6, "mode": "empty", "first": 586574708, "setup": 586456875, "import_ns": 21218042, "build_ms": 130.74324998888187, "load_ms": 324.04541701544076, "pack_ms": 0.22200000239536166, "cache": false}
+{"case": 1, "mode": "empty", "first": 580229166, "setup": 580155625, "import_ns": 20846417, "build_ms": 130.59583399444818, "load_ms": 326.3547910028137, "pack_ms": 0.2032910124398768, "cache": false}
+{"case": 2, "mode": "empty", "first": 582109209, "setup": 582059042, "import_ns": 23317750, "build_ms": 148.57541699893773, "load_ms": 298.6333330045454, "pack_ms": 0.19262501155026257, "cache": false}
+{"case": 2, "mode": "installed", "first": 2935375, "setup": 2923958, "import_ns": 27938917, "build_ms": 0.00012500095181167126, "load_ms": 0.4864170041400939, "pack_ms": 0.12916600098833442, "cache": true}
+{"case": 13, "mode": "installed", "first": 2076667, "setup": 1976875, "import_ns": 22299916, "build_ms": 0.00012500095181167126, "load_ms": 0.26633302331902087, "pack_ms": 0.2858749940060079, "cache": true}
+{"case": 4, "mode": "empty", "first": 579605292, "setup": 579475209, "import_ns": 21856292, "build_ms": 130.03299999400042, "load_ms": 317.875417007599, "pack_ms": 0.22258399985730648, "cache": false}
+{"case": 9, "mode": "eager", "first": 134625, "setup": 0}
+{"case": 14, "mode": "empty", "first": 639148833, "setup": 638331125, "import_ns": 23448834, "build_ms": 130.55895798606798, "load_ms": 370.4532500123605, "pack_ms": 0.5077079986222088, "cache": false}
+{"case": 7, "mode": "empty", "first": 548029625, "setup": 547820458, "import_ns": 22326416, "build_ms": 129.52158297412097, "load_ms": 288.03600001265295, "pack_ms": 0.2712499990593642, "cache": false}
+{"case": 3, "mode": "eager", "first": 60792, "setup": 0}
+{"case": 0, "mode": "empty", "first": 548277250, "setup": 548236333, "import_ns": 21038000, "build_ms": 131.9112080091145, "load_ms": 286.7942090088036, "pack_ms": 0.1945830008480698, "cache": false}
+{"case": 14, "mode": "eager", "first": 317375, "setup": 0}
+{"case": 12, "mode": "installed", "first": 1666333, "setup": 1613375, "import_ns": 22238250, "build_ms": 0.00012500095181167126, "load_ms": 0.23945802240632474, "pack_ms": 0.19550000433810055, "cache": true}

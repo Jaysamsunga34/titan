@@ -1,0 +1,38 @@
+{
+  "wave-small": {
+    "patch_us": 16.376659751037344,
+    "quant_pack_us": 43.802937759336096,
+    "dot_epilogue_us": 34.93012033195021,
+    "pool_us": 46.35035684647303
+  },
+  "wave-wide": {
+    "patch_us": 24.546082987551866,
+    "quant_pack_us": 67.36197925311204,
+    "dot_epilogue_us": 63.459497925311204,
+    "pool_us": 41.807634854771784
+  },
+  "wave-point": {
+    "patch_us": 0.10700414937759337,
+    "quant_pack_us": 46.29551452282158,
+    "dot_epilogue_us": 69.93105394190871,
+    "pool_us": 88.10965560165975
+  },
+  "grid-small": {
+    "patch_us": 38.4029958506224,
+    "quant_pack_us": 43.2346265560166,
+    "dot_epilogue_us": 28.38575518672199,
+    "pool_us": 31.993352697095435
+  },
+  "grid-wide": {
+    "patch_us": 94.73636099585062,
+    "quant_pack_us": 86.56063070539419,
+    "dot_epilogue_us": 50.05243153526971,
+    "pool_us": 27.66148132780083
+  },
+  "grid-point": {
+    "patch_us": 0.04392946058091286,
+    "quant_pack_us": 38.793070539419084,
+    "dot_epilogue_us": 68.25130705394191,
+    "pool_us": 76.93463485477179
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "winner": "static90",
+  "batch": 8,
+  "max_nrmse": 0.02,
+  "max_bytes": null,
+  "candidates": [
+    {
+      "name": "fp",
+      "bytes": 161820,
+      "nrmse": 1.7774566564680422e-07,
+      "round_ns": [
+        1097396.0,
+        1095812.5,
+        1098812.5
+      ],
+      "ns": 1097396.0
+    },
+    {
+      "name": "dynamic",
+      "bytes": 42800,
+      "nrmse": 0.0035026968798948202,
+      "round_ns": [
+        1769042.0,
+        1770354.0,
+        1768875.0
+      ],
+      "ns": 1769042.0
+    },
+    {
+      "name": "static90",
+      "bytes": 42836,
+      "nrmse": 0.006016706847360302,
+      "round_ns": [
+        912521.0,
+        913791.0,
+        911583.0
+      ],
+      "ns": 912521.0
+    },
+    {
+      "name": "static100",
+      "bytes": 42836,
+      "nrmse": 0.008471022827040597,
+      "round_ns": [
+        914687.5,
+        914166.5,
+        913271.0
+      ],
+      "ns": 914166.5
+    },
+    {
+      "name": "static110",
+      "bytes": 42836,
+      "nrmse": 0.009503219075774985,
+      "round_ns": [
+        913374.5,
+        911021.0,
+        913958.5
+      ],
+      "ns": 913374.5
+    }
+  ],
+  "eval_nrmse": 0.007888680323958397,
+  "scope": "synthetic 12-channel signals, random model, compiler parity only"
+}

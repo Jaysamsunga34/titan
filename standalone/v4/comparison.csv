@@ -1,0 +1,127 @@
+name,input,model,torch_first_ms,torch_ns_us,torch_ns_p95_us,torch_trips_us,torch_trips_p95_us,torch_bytes,torch_max,torch_nrmse,fp_first_ms,fp_ns_us,fp_ns_p95_us,fp_trips_us,fp_trips_p95_us,fp_bytes,fp_max,fp_nrmse,dynamic_first_ms,dynamic_ns_us,dynamic_ns_p95_us,dynamic_trips_us,dynamic_trips_p95_us,dynamic_bytes,dynamic_max,dynamic_nrmse,static_first_ms,static_ns_us,static_ns_p95_us,static_trips_us,static_trips_p95_us,static_bytes,static_max,static_nrmse,fp_gain,static_gain,size_ratio
+wave-small,2×11×401,"Sequential(
+  (0): Conv1d(11, 35, kernel_size=(5,), stride=(1,), padding=(2,), bias=False)
+  (1): BatchNorm1d(35, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): MaxPool1d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (4): Conv1d(35, 49, kernel_size=(3,), stride=(1,), padding=(1,))
+  (5): BatchNorm1d(49, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (6): ReLU()
+  (7): AvgPool1d(kernel_size=(2,), stride=(2,), padding=(0,))
+  (8): Conv1d(49, 37, kernel_size=(1,), stride=(1,))
+)",360.258208,121.688,131.5,138.2285,149.125,42444,0.0,0.0,4.70725,44.375,45.792,54.979,57.917,54220,2.682209014892578e-07,2.2485329523990725e-07,4.134416,63.2285,64.958,73.75,77.958,15024,0.01037248969078064,0.011009637175609195,4.617334,32.0835,32.875,42.708,45.375,15300,0.015418648719787598,0.019050604059217466,2.7422647887323945,3.7928530241401344,3.5437908496732025
+wave-wide,3×88×287,"Sequential(
+  (0): Conv1d(88, 160, kernel_size=(3,), stride=(1,), padding=(1,), bias=False)
+  (1): BatchNorm1d(160, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): AvgPool1d(kernel_size=(2,), stride=(2,), padding=(0,))
+  (4): Conv1d(160, 208, kernel_size=(3,), stride=(1,), padding=(1,))
+  (5): BatchNorm1d(208, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (6): ReLU()
+  (7): MaxPool1d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (8): Conv1d(208, 37, kernel_size=(1,), stride=(1,))
+)",360.326875,489.396,505.208,556.0415,576.458,610572,0.0,0.0,5.132791,251.0835,257.208,303.9375,310.916,654140,4.172325134277344e-07,5.665938259204909e-07,5.130333,308.9375,320.666,362.479,376.25,166544,0.00828060507774353,0.015200546931694136,4.67225,164.4375,167.166,217.25,225.333,166564,0.013338565826416016,0.02431100134759837,1.9491364426575224,2.97618244013683,3.927259191662064
+wave-point,3×144×221,"Sequential(
+  (0): Conv1d(144, 224, kernel_size=(1,), stride=(1,), bias=False)
+  (1): BatchNorm1d(224, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): MaxPool1d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (4): Conv1d(224, 176, kernel_size=(1,), stride=(1,))
+  (5): BatchNorm1d(176, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (6): ReLU()
+  (7): AvgPool1d(kernel_size=(2,), stride=(2,), padding=(0,))
+  (8): Conv1d(176, 37, kernel_size=(1,), stride=(1,))
+)",358.922167,387.084,409.167,466.2295,491.75,324620,0.0,0.0,3.796,133.354,144.959,199.75,213.833,348092,4.172325134277344e-07,3.680854260164028e-07,5.079709,187.542,192.875,251.4375,259.666,90256,0.010049387812614441,0.013351200197323247,4.823292,118.8955,122.083,182.0835,188.833,90276,0.0144781693816185,0.02077959185954414,2.9026800845868888,3.255665689618194,3.855864238557313
+grid-small,2×5×35×43,"Sequential(
+  (0): Conv2d(5, 31, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+  (1): BatchNorm2d(31, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): AvgPool2d(kernel_size=2, stride=2, padding=0)
+  (4): Conv2d(31, 45, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (5): BatchNorm2d(45, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (6): ReLU()
+  (7): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (8): Conv2d(45, 37, kernel_size=(1, 1), stride=(1, 1))
+)",358.816167,230.8125,237.667,249.7505,260.125,68812,0.0,0.0,5.087208,137.875,141.0,150.396,154.375,89388,2.384185791015625e-07,2.8461357623536733e-07,3.894041,189.4795,193.084,202.3955,207.417,23664,0.006593057885766029,0.009232883566930786,4.862042,89.5415,92.542,102.3955,106.291,24964,0.012552037835121155,0.016805289010471805,1.6740707162284678,2.5777153610337105,3.580676173690114
+grid-wide,1×56×28×32,"Sequential(
+  (0): Conv2d(56, 112, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+  (1): BatchNorm2d(112, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (4): Conv2d(112, 144, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (5): BatchNorm2d(144, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (6): ReLU()
+  (7): AvgPool2d(kernel_size=2, stride=2, padding=0)
+  (8): Conv2d(144, 37, kernel_size=(1, 1), stride=(1, 1))
+)",357.945625,416.8545,425.417,469.229,484.958,837132,0.0,0.0,5.351041,262.7085,270.708,304.0835,314.208,941436,4.172325134277344e-07,5.34001968056306e-07,3.964792,328.375,333.75,369.2085,378.208,237584,0.008736759424209595,0.012201669269017808,5.261542,126.167,130.875,167.083,175.542,237604,0.012466460466384888,0.018142040793099688,1.586756804595207,3.3039899498284018,3.962206023467618
+grid-point,2×128×24×22,"Sequential(
+  (0): Conv2d(128, 224, kernel_size=(1, 1), stride=(1, 1), bias=False)
+  (1): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): AvgPool2d(kernel_size=2, stride=2, padding=0)
+  (4): Conv2d(224, 176, kernel_size=(1, 1), stride=(1, 1))
+  (5): BatchNorm2d(176, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (6): ReLU()
+  (7): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (8): Conv2d(176, 37, kernel_size=(1, 1), stride=(1, 1))
+)",358.950125,339.1665,346.792,442.7915,454.125,310284,0.0,0.0,5.16625,171.146,175.209,257.6665,269.041,333756,4.172325134277344e-07,3.9282712817281533e-07,4.875708,209.042,214.791,294.8955,305.625,86672,0.006661493331193924,0.011635795748863021,5.24125,180.625,184.584,267.021,276.375,86692,0.013487011194229126,0.022176642108323992,1.9817378144975635,1.8777384083044981,3.8499054122641074
+wave-head,2×13×319,"Sequential(
+  (0): Conv1d(13, 41, kernel_size=(3,), stride=(1,), padding=(1,))
+  (1): BatchNorm1d(41, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): ResidualBlock(
+    (body): Sequential(
+      (0): Conv1d(41, 41, kernel_size=(3,), stride=(1,), padding=(1,), bias=False)
+      (1): BatchNorm1d(41, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU()
+      (3): Conv1d(41, 41, kernel_size=(3,), stride=(1,), padding=(1,), bias=False)
+      (4): BatchNorm1d(41, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    )
+  )
+  (4): MaxPool1d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (5): Conv1d(41, 82, kernel_size=(3,), stride=(1,), padding=(1,))
+  (6): BatchNorm1d(82, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (7): ReLU()
+  (8): ResidualBlock(
+    (body): Sequential(
+      (0): Conv1d(82, 82, kernel_size=(3,), stride=(1,), padding=(1,), bias=False)
+      (1): BatchNorm1d(82, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU()
+      (3): Conv1d(82, 82, kernel_size=(3,), stride=(1,), padding=(1,), bias=False)
+      (4): BatchNorm1d(82, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    )
+  )
+  (9): AdaptiveAvgPool1d(output_size=1)
+  (10): Flatten(start_dim=1, end_dim=-1)
+  (11): Linear(in_features=82, out_features=9, bias=True)
+)",365.293917,246.9995,258.75,261.458,272.584,269647,0.0,0.0,4.891417,127.6665,130.291,135.9375,139.959,321520,1.341104507446289e-07,2.4419374812813116e-07,3.893083,189.313,195.375,199.0005,205.584,84056,0.003143623471260071,0.007190745191425606,4.244125,107.875,110.459,115.8335,120.541,87164,0.006502807140350342,0.014663930261220023,1.9347244578648275,2.2896825028968717,3.688678812353724
+grid-head,2×3×23×25,"Sequential(
+  (0): Conv2d(3, 38, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (1): BatchNorm2d(38, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (2): ReLU()
+  (3): ResidualBlock(
+    (body): Sequential(
+      (0): Conv2d(38, 38, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (1): BatchNorm2d(38, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU()
+      (3): Conv2d(38, 38, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (4): BatchNorm2d(38, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    )
+  )
+  (4): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (5): Conv2d(38, 76, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (6): BatchNorm2d(76, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (7): ReLU()
+  (8): ResidualBlock(
+    (body): Sequential(
+      (0): Conv2d(76, 76, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (1): BatchNorm2d(76, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+      (2): ReLU()
+      (3): Conv2d(76, 76, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (4): BatchNorm2d(76, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    )
+  )
+  (9): AdaptiveAvgPool2d(output_size=1)
+  (10): Flatten(start_dim=1, end_dim=-1)
+  (11): Linear(in_features=76, out_features=11, bias=True)
+)",360.134416,626.4375,647.708,641.854,661.166,648719,0.0,0.0,4.462125,510.2085,524.458,519.25,532.833,850188,1.1920928955078125e-07,1.925377928101564e-07,5.342042,694.7915,706.0,704.8545,714.875,215824,0.004440613090991974,0.006670810190729562,5.0755,250.3545,255.25,259.0415,264.334,219956,0.006251975893974304,0.012137779250658468,1.2278068671925302,2.5022018777373685,3.8652639618832856

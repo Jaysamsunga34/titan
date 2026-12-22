@@ -1,0 +1,16 @@
+build/
+.venv/
+__pycache__/
+validation/data/
+.DS_Store
+.env
+.env.*
+*.log
+!linux/recheck.log
+!large/cache.log
+!large/profile.log
+!large/unroll.log
+winners/
+old-winners/
+*.tmp
+*.zip

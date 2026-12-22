@@ -1,0 +1,30 @@
+{
+  "torch": {
+    "correct": 358,
+    "total": 360,
+    "changes": 0,
+    "max_error": 0.0,
+    "nrmse": 0.0
+  },
+  "fp": {
+    "correct": 358,
+    "total": 360,
+    "changes": 0,
+    "max_error": 1.7642974853515625e-05,
+    "nrmse": 1.0090848263644148e-06
+  },
+  "dynamic": {
+    "correct": 358,
+    "total": 360,
+    "changes": 0,
+    "max_error": 0.14821386337280273,
+    "nrmse": 0.008496658876538277
+  },
+  "static": {
+    "correct": 358,
+    "total": 360,
+    "changes": 0,
+    "max_error": 0.1995558738708496,
+    "nrmse": 0.011721231043338776
+  }
+}

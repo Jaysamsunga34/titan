@@ -1,3 +1,7 @@
+# Audit checkpoint · 22 December 2026
+
+The logged-in verification passed with no skips, including automatic Metal selection. The later audit added the offline dashboard, package filtering and compiler input checks. See [audit scope](docs/AUDIT.md) for the fresh test results and environment limits. The notes below are historical.
+
 # Integrated checkpoint · 22 December 2026
 
 Milestones 1–5 delivered. Native release, wheel, tuning replay, standalone CNN and INT8, Linux ARM64 VM, Metal and patient-disjoint PTB-XL results are bundled. The installed project uses make verify. Full verification in the logged-in M5 Terminal uses make verify-live. The last integrated run checked 19 unit tests, 153 extended comparisons and 80 panel checks on each CPU environment. ECG replay matched. Metal samples were verified offline and the routing tests passed. The sandbox cannot dispatch Metal, so a live check of automatic selection remains. No implementation step is required before verification.

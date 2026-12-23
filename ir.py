@@ -41,6 +41,12 @@ def verify(g):
         raise ValueError('Expected one input and a matrix output')
 
 def lower(model,x):
+    if not isinstance(model,nn.Module) or not isinstance(x,torch.Tensor):
+        raise ValueError('Expected a PyTorch module and tensor')
+    if any(m._forward_hooks or m._forward_pre_hooks for m in model.modules()):
+        raise ValueError('Forward hooks are unsupported. Remove them before compilation.')
+    if any('forward' in vars(m) for m in model.modules()):
+        raise ValueError('Instance-level forward overrides cannot be traced reliably')
     if any(m.training for m in model.modules()) or x.ndim!=2:
         raise ValueError('Expected eval and matrix')
     check(x,tuple(x.shape))
@@ -57,9 +63,7 @@ def lower(model,x):
     # Directly lower the exact standard containers. Custom modules still use FX.
     if (type(model) is nn.Sequential and len(model) and
         all(type(layer) in (nn.Linear,nn.ReLU) and not getattr(layer,'inplace',False)
-            for layer in model) and
-        all('forward' not in vars(layer) and not layer._forward_hooks and not layer._forward_pre_hooks
-            for layer in model.modules())):
+            for layer in model)):
         i=emit('input',(),x.shape)
         for layer in model:
             if type(layer) is nn.Linear:

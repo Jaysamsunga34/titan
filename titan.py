@@ -5,8 +5,15 @@ from backend import Program
 PASSES={'dead','fold','fuse','reuse'}
 
 def compile(model,example_inputs,target='cpu',opt_level=0,*,disable=(),schedule=None,max_scratch=None,retune=False):
-    if target not in ('cpu','metal','metal_dense','metal_tiled') or opt_level not in range(4):
+    if target not in ('cpu','metal','metal_dense','metal_tiled') or type(opt_level) is not int or opt_level not in range(4):
         raise ValueError('Expected CPU O0–O3 or Metal O0–O2')
+    disable=tuple(disable)
+    if set(disable)-PASSES:
+        raise ValueError(f'Unknown disabled passes: {set(disable)-PASSES}')
+    if max_scratch is not None and (type(max_scratch) is not int or max_scratch<0):
+        raise ValueError('max_scratch must be a nonnegative byte count')
+    if schedule is not None and (not isinstance(schedule,(tuple,list)) or len(schedule) not in (2,3)):
+        raise ValueError('Expected (tile, pack) or (tile, pack, rows)')
     x,=example_inputs
     original,w=lower(model,x)
     passes=PASSES.difference(disable) if opt_level else set()
@@ -29,6 +36,8 @@ def compile(model,example_inputs,target='cpu',opt_level=0,*,disable=(),schedule=
                     return DenseMetal(g,w,x,max_scratch)
         return Metal(g,w,x,max_scratch)
     def build(tile,pack,rows=1):
+        if type(rows) is not int or type(tile) is not int or type(pack) is not bool:
+            raise ValueError('Expected integer tile and rows, boolean pack')
         if rows==32 and (tile!=32 or not sme.available()):
             raise ValueError("SME requires 512-bit streaming vectors")
         if (type(rows)==int and type(tile)==int and rows in (6,8) and pack is True and tile in ((8,16) if rows==6 else (12,))):

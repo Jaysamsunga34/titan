@@ -11,6 +11,7 @@ Run from the project root with a .venv containing torch and numpy. On the M5 use
     bash large/linux.sh study.py linux > large/linux.json
     bash large/linux.sh study.py linux > large/repeat.json
     .venv/bin/python large/report.py
+    make dashboard
 
 The JSON us arrays are ordered original Titan, new Titan and PyTorch. GPU device arrays are original and new Titan. Times are microseconds. Results exclude setup, compilation and packing. The two Linux runs use the same seed and shapes to assess timing variability.
 

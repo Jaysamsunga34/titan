@@ -42,4 +42,4 @@ The paths have separate capabilities. GPU acceleration is for dense FP32 graphs.
 
 ## Distribution
 
-Run make dist from the development checkout to rebuild the original native distribution, run integrated checks and assemble build/Titan-complete.zip. The complete archive includes a SHA-256 inventory for checking files immediately after extraction. For a changed checkout, regenerate the archive with python bundle.py after testing. The native-only archive is release/Titan-M5.zip. Source and build products are local. Nothing has been published.
+Run make dist from the development checkout to rebuild the original native distribution, run integrated checks and assemble build/Titan-complete.zip. The complete archive includes a SHA-256 inventory for checking files immediately after extraction. For a changed checkout, regenerate the archive with python bundle.py after testing. The native-only archive is release/Titan-M5.zip. Open index.html for the offline dashboard. The native-only ZIP is generated locally by make release.

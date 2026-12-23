@@ -85,3 +85,7 @@ verify-live:
 	$(PY) verify_release.py --strict
 dist: release verify
 	$(PY) bundle.py
+
+.PHONY: dashboard
+dashboard:
+	python3 dashboard.py
